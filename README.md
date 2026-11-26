@@ -1,6 +1,15 @@
 # Hi, I'm Amir Fereshtian 👋
 
 **RF & Antenna Design Engineer** · PhD researcher in Electronic Engineering at **Universitat Politècnica de Catalunya (UPC)**, Barcelona
+
+I'm an RF/microwave engineer specializing in antenna design, RF energy harvesting, wireless power transfer (WPT) and UHF RFID. My work covers the full RF design cycle: electromagnetic simulation and circuit design, PCB prototyping, experimental characterization and performance optimization.
+
+I work with Ansys HFSS, CST Studio Suite, Altair FEKO, Keysight EMPro/ADS, MATLAB and Altium Designer, and with lab equipment including vector network analyzers (VNAs), spectrum analyzers, RF signal generators and source measurement units (SMUs). My previous work includes Ka-band phased-array antennas for satellite ground stations, VHF/UHF monopole antennas for CubeSats, and wireless power transfer systems.
+
+I'm interested in industry opportunities in RF design, antenna engineering, microwave engineering and electromagnetics.
+
+📂 On this profile, you can find photos, videos and design files from some of the projects I have worked on throughout my career.
+
 - 🔋 **PhD research:** RF energy harvesting for IoT sensor nodes and UHF RFID read-range enhancement (EU EIC Pathfinder project SUSTAIN)
 - 🛰️ **Industry experience (2019–2022):** Ka-band phased arrays and CubeSat antennas for satellite communications
 - ⚡ **Wireless power transfer:** magnetic-resonance coils from 200 kHz to 13.56 MHz, built and measured
