@@ -1,11 +1,8 @@
 # Hi, I'm Amir Fereshtian 👋
 
 **RF & Antenna Design Engineer** · PhD researcher in Electronic Engineering at **Universitat Politècnica de Catalunya (UPC)**, Barcelona
-
-I design, simulate and measure antennas and microwave circuits from VHF up to Ka-band.
-
-- 🛰️ **Industry experience (2019–2022):** Ka-band phased arrays and CubeSat antennas for satellite communications
 - 🔋 **PhD research:** RF energy harvesting for IoT sensor nodes and UHF RFID read-range enhancement (EU EIC Pathfinder project SUSTAIN)
+- 🛰️ **Industry experience (2019–2022):** Ka-band phased arrays and CubeSat antennas for satellite communications
 - ⚡ **Wireless power transfer:** magnetic-resonance coils from 200 kHz to 13.56 MHz, built and measured
 - 📍 Based in Barcelona, Spain
 
