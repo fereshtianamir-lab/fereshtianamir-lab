@@ -53,6 +53,9 @@ UHF RFID tag design and characterization at 866 MHz: passive and semi-passive ta
 Computational electromagnetics in MATLAB from my master's coursework: FDTD (1-D Yee scheme, 2-D TMz with point and line sources, graded PML), finite-difference (strip-line impedance, wave equation) and finite-element (Laplace, waveguide cutoff) solvers, with field animations.
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas"><img src="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas/raw/main/Ka-Band-CP-Array-16x16/beam_steering_gain_patterns.jpg" width="100%" alt="Ka-band phased array beam-steering gain patterns"></a>
+<h3><a href="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas">TTC-and-Phased-Array-SatCom-Antennas</a> <sub>(2021)</sub></h3>
+Ka-band circularly polarized phased arrays for satellite communications, 16–21 GHz in HFSS: 8×8 (64-element) and 16×16 (256-element) stacked-patch arrays with beam steering (≈ 31.5 dB peak gain), with downloadable source files.
 </td>
 </tr>
 </table>
