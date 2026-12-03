@@ -24,7 +24,7 @@ I work with Ansys HFSS, CST Studio Suite, Altair FEKO, Keysight EMPro/ADS, MATLA
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/fereshtianamir-lab/RF-Antenna"><img src="https://github.com/fereshtianamir-lab/RF-Antenna/raw/main/Antenna/HFSS-Simulations/SIW-Antenna/siw_hfss_preview.png" width="100%" alt="SIW-fed end-fire antenna, HFSS model"></a>
+<a href="https://github.com/fereshtianamir-lab/RF-Antenna"><img src="https://github.com/fereshtianamir-lab/RF-Antenna/raw/main/Media/rf_antenna_overview.png" width="100%" alt="SIW, horn and conical-spiral antenna models with simulated S11 and radiation pattern"></a>
 <h3><a href="https://github.com/fereshtianamir-lab/RF-Antenna">RF-Antenna</a> <sub>(2014⁠–⁠2021)</sub></h3>
 Antenna and RF design projects from VHF (54 MHz) to Ka-band (21 GHz) in HFSS, CST and FEKO: SIW, horn, helix, conical spiral and LPDA antennas, and transmission lines. Includes downloadable source files.
 </td>
@@ -53,7 +53,7 @@ UHF RFID tag design and characterization at 866 MHz: passive and semi-passive ta
 Computational electromagnetics in MATLAB from my master's coursework: FDTD (1-D Yee scheme, 2-D TMz with point and line sources, graded PML), finite-difference (strip-line impedance, wave equation) and finite-element (Laplace, waveguide cutoff) solvers, with field animations.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas"><img src="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas/raw/main/Ka-Band-CP-Array-16x16/beam_steering_gain_patterns.jpg" width="100%" alt="Ka-band phased array beam-steering gain patterns"></a>
+<a href="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas"><img src="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas/raw/main/Ka-Band-CP-Array-16x16/array_16x16_hfss_model.jpg" width="100%" alt="Ka-band 16x16 (256-element) phased array, HFSS model"></a>
 <h3><a href="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas">TTC-and-Phased-Array-SatCom-Antennas</a> <sub>(2021)</sub></h3>
 Ka-band circularly polarized phased arrays for satellite communications, 16–21 GHz in HFSS: 8×8 (64-element) and 16×16 (256-element) stacked-patch arrays with beam steering (≈ 31.5 dB peak gain), with downloadable source files.
 </td>
