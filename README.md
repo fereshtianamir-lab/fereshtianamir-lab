@@ -53,9 +53,9 @@ UHF RFID tag design and characterization at 866 MHz: passive and semi-passive ta
 Computational electromagnetics in MATLAB from my master's coursework: FDTD (1-D Yee scheme, 2-D TMz with point and line sources, graded PML), finite-difference (strip-line impedance, wave equation) and finite-element (Laplace, waveguide cutoff) solvers, with field animations.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas"><img src="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas/raw/main/Ka-Band-CP-Array-16x16/array_16x16_hfss_model.jpg" width="100%" alt="Ka-band 16x16 (256-element) phased array, HFSS model"></a>
-<h3><a href="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas">TTC-and-Phased-Array-SatCom-Antennas</a> <sub>(2021)</sub></h3>
-Ka-band circularly polarized phased arrays for satellite communications, 16–21 GHz in HFSS: 8×8 (64-element) and 16×16 (256-element) stacked-patch arrays with beam steering (≈ 31.5 dB peak gain), with downloadable source files.
+<a href="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas"><img src="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas/raw/main/Media/satcom_overview.png" width="100%" alt="Ka-band 16x16 phased array and VHF/UHF turnstile antennas on a 6U CubeSat"></a>
+<h3><a href="https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas">TTC-and-Phased-Array-SatCom-Antennas</a> <sub>(2019⁠–⁠2022)</sub></h3>
+Satellite-communication antennas in HFSS: Ka-band circularly polarized phased arrays (8×8 and 16×16, 16–21 GHz, beam steering, ≈ 31.5 dB peak gain) for satcom user terminals, and VHF/UHF TT&C turnstile and monopole antennas for a 6U CubeSat.
 </td>
 </tr>
 </table>
