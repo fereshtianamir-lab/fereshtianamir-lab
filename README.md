@@ -24,9 +24,9 @@ I work with Ansys HFSS, CST Studio Suite, Altair FEKO, Keysight EMPro/ADS, MATLA
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/fereshtianamir-lab/RF-Antenna"><img src="https://github.com/fereshtianamir-lab/RF-Antenna/raw/main/Antenna/HFSS-Simulations/Ka-Band-CP-Array-16x16/array_16x16_hfss_model.jpg" width="100%" alt="Ka-band 16x16 phased array"></a>
+<a href="https://github.com/fereshtianamir-lab/RF-Antenna"><img src="https://github.com/fereshtianamir-lab/RF-Antenna/raw/main/Antenna/HFSS-Simulations/SIW-Antenna/siw_hfss_preview.png" width="100%" alt="SIW-fed end-fire antenna, HFSS model"></a>
 <h3><a href="https://github.com/fereshtianamir-lab/RF-Antenna">RF-Antenna</a> <sub>(2014⁠–⁠2021)</sub></h3>
-Antenna and RF design projects from VHF (54 MHz) to Ka-band (21 GHz) in HFSS, CST and FEKO: Ka-band phased arrays for satellite communications, SIW, horn, helix, conical spiral and LPDA antennas, and transmission lines. Includes downloadable source files.
+Antenna and RF design projects from VHF (54 MHz) to Ka-band (21 GHz) in HFSS, CST and FEKO: SIW, horn, helix, conical spiral and LPDA antennas, and transmission lines. Includes downloadable source files.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/fereshtianamir-lab/Wireless-Power-Transfer"><img src="https://github.com/fereshtianamir-lab/Wireless-Power-Transfer/raw/main/Media/wpt_led_load.gif" width="100%" alt="Wireless power transfer demo"></a>
