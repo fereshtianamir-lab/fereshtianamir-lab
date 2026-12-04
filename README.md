@@ -49,7 +49,7 @@ UHF RFID tag design and characterization at 866 MHz: passive and semi-passive ta
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/fereshtianamir-lab/Numerical-Methods"><img src="https://github.com/fereshtianamir-lab/Numerical-Methods/raw/main/FDTD/2D_FDTD_PML/media/fdtd_2d_pml_3d.gif" width="100%" alt="2-D FDTD simulation with a graded PML absorbing layer"></a>
-<h3><a href="https://github.com/fereshtianamir-lab/Numerical-Methods">Numerical-Methods</a> <sub>(MSc)</sub></h3>
+<h3><a href="https://github.com/fereshtianamir-lab/Numerical-Methods">Numerical-Methods</a> <sub>(MSc, 2017⁠–⁠2019)</sub></h3>
 Computational electromagnetics in MATLAB from my master's coursework: FDTD (1-D Yee scheme, 2-D TMz with point and line sources, graded PML), finite-difference (strip-line impedance, wave equation) and finite-element (Laplace, waveguide cutoff) solvers, with field animations.
 </td>
 <td width="50%" valign="top">
