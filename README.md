@@ -1,7 +1,7 @@
 # Hi, I'm Amir Fereshtian 👋
 an RF/microwave engineer specializing in antenna design, RF energy harvesting, wireless power transfer (WPT) and UHF RFID. My work covers the full RF design cycle: electromagnetic simulation and circuit design, PCB prototyping, experimental characterization and performance optimization.
 
-I work with Ansys HFSS, CST Studio Suite, Altair FEKO, Keysight EMPro/ADS, MATLAB and Altium Designer, and with lab equipment including vector network analyzers (VNAs), spectrum analyzers, RF signal generators and source measurement units (SMUs). My previous work includes Ka-band phased-array antennas for satellite ground stations, VHF/UHF monopole antennas for CubeSats, and wireless power transfer systems.
+I work with Ansys HFSS, CST Studio Suite, Altair FEKO, Keysight EMPro/ADS, MATLAB and Altium Designer, and with lab equipment including vector network analyzers (VNAs), spectrum analyzers, RF signal generators and source measurement units (SMUs). My previous work includes Ka-band phased-array antennas for satellite ground stations, VHF/UHF monopole antennas for 6U CubeSats for TT&C applications. 
 
 📂 On this profile, you can find photos, videos and design files from some of the projects I have worked on throughout my career.
 
