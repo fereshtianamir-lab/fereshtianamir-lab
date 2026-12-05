@@ -6,7 +6,7 @@ I work with Ansys HFSS, CST Studio Suite, Altair FEKO, Keysight EMPro/ADS, MATLA
 📂 On this profile, you can find photos, videos and design files from some of the projects I have worked on throughout my career.
 
 - 🔋 **PhD research:** RF energy harvesting for IoT sensor nodes and UHF RFID read-range enhancement (EU EIC Pathfinder project SUSTAIN)
-- 🛰️ **Industry experience (2019–2022):** Ka-band phased arrays and CubeSat antennas for satellite communications
+- 🛰️ **Industry experience (2019–2022):** Link Budget theory,  Ka-band phased arrays and CubeSat antennas for satellite communications
 - ⚡ **Wireless power transfer:** magnetic-resonance coils from 200 kHz to 13.56 MHz, built and measured
 - 📍 Based in Barcelona, Spain
 
